@@ -1,0 +1,23 @@
+GOL HT RADAR AI — protótipo PWA gratuito
+
+COMO USAR
+1. Extraia o ZIP.
+2. Publique a pasta em um serviço de hospedagem estática HTTPS (por exemplo, GitHub Pages ou Netlify).
+3. Abra o endereço no Chrome do Android.
+4. Menu ⋮ > Instalar aplicativo / Adicionar à tela inicial.
+5. Informe manualmente os dados ao vivo e toque em ANALISAR PARTIDA.
+
+CONFIGURAÇÃO APLICADA
+- Período: 0–45 minutos
+- Pressão: Alta
+- Alertas: Somente sinais fortes
+- Competições: Todas (o filtro de competição não limita a entrada manual)
+
+REGRA DO SINAL FORTE
+- Minuto entre 0 e 45
+- Pelo menos 3 chutes no alvo
+- Pressão informada >= 70/100
+- Pelo menos 3 dos 5 critérios: chutes no alvo >=3; escanteios >=4; ataques perigosos >=25; finalizações >=8; pressão >=70.
+
+IMPORTANTE
+Este protótipo não consulta automaticamente partidas nem fornece dados ao vivo. Para isso, é necessário contratar/obter uma API de resultados e estatísticas, criar um backend seguro e integrar notificações push. Não coloque chaves privadas de API no JavaScript do navegador. O índice 0–100 é um indicador heurístico, não uma probabilidade estatística calibrada nem garantia de gol.

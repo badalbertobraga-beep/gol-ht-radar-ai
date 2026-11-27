@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101d2b"><meta name="description" content="Radar gratuito de pressão e alerta de gol no primeiro tempo.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<title>GOL HT RADAR AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="ball">⚽</span><div><h1>GOL HT <b>RADAR AI</b></h1><small>MONITOR DE PRESSÃO • PRIMEIRO TEMPO</small></div></div><span class="pill">GRÁTIS</span></header>
+<main>
+<section class="hero"><div><span class="eyebrow">CONFIGURAÇÃO ATIVA</span><h2>Radar de gols HT</h2><p>0–45 min · Pressão alta · Somente sinais fortes · Todas as competições</p></div><div class="pulse">● MONITOR PRONTO</div></section>
+<section class="stats">
+ <article><strong id="gamesCount">0</strong><span>Jogos analisados</span></article>
+ <article><strong id="alertsCount">0</strong><span>Alertas fortes</span></article>
+ <article><strong id="topScore">—</strong><span>Maior índice</span></article>
+</section>
+<section class="panel">
+ <div class="section-head"><div><h3>Adicionar jogo ao monitor</h3><p>Insira os números atuais da partida.</p></div><span class="tag">AO VIVO / MANUAL</span></div>
+ <form id="matchForm">
+  <label>Partida<input id="matchName" required placeholder="Ex.: Time A x Time B"></label>
+  <div class="fields">
+   <label>Minuto<input id="minute" type="number" min="0" max="45" value="28" required></label>
+   <label>Finalizações<input id="shots" type="number" min="0" value="10" required></label>
+   <label>No alvo<input id="target" type="number" min="0" value="4" required></label>
+   <label>Escanteios<input id="corners" type="number" min="0" value="5" required></label>
+   <label>Ataques perigosos<input id="danger" type="number" min="0" value="30" required></label>
+   <label>Pressão (0–100)<input id="pressure" type="number" min="0" max="100" value="75" required></label>
+  </div>
+  <button type="submit">ANALISAR PARTIDA</button>
+ </form>
+ <p class="hint">O modo manual funciona sem cadastro. Dados automáticos exigem integração com um provedor de estatísticas ao vivo.</p>
+</section>
+<section class="panel"><div class="section-head"><div><h3>Alertas fortes</h3><p>Somente jogos que atingem os critérios definidos.</p></div><button class="ghost" id="clearBtn" type="button">Limpar</button></div><div id="alerts" class="empty">Nenhum alerta ainda. Adicione uma partida para analisar.</div></section>
+<section class="panel"><div class="section-head"><div><h3>Partidas monitoradas</h3><p>Índice calculado com os indicadores informados.</p></div></div><div id="matches" class="empty">Nenhuma partida adicionada.</div></section>
+<section class="disclaimer"><b>Importante:</b> o radar identifica pressão estatística, não prevê gols com certeza. Escanteios e finalizações podem não resultar em gol. Não é recomendação de aposta.</section>
+</main>
+<footer>GOL HT RADAR AI · Protótipo gratuito · Dados manuais nesta versão</footer>
+<script src="app.js"></script>
+</body></html>

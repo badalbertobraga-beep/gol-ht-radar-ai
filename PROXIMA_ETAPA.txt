@@ -1,0 +1,21 @@
+GOL HT RADAR AI — próximo passo: monitoramento automático
+
+A versão entregue é um protótipo PWA instalável com análise manual.
+Para automatizar, precisamos conectar uma API de futebol ao vivo e um backend.
+
+Arquitetura recomendada:
+1. Frontend PWA: aplicativo instalado no Android.
+2. Backend: consulta periódica à API de partidas e estatísticas.
+3. Motor de regras: aplica os critérios HT configurados (0–45, pressão alta, sinais fortes).
+4. Notificações: Web Push para avisar no celular.
+5. Segurança: guardar a chave da API somente no backend, nunca no navegador.
+
+Configuração atual do alerta forte:
+- Minuto entre 0 e 45.
+- Pelo menos 3 chutes no alvo.
+- Pressão >= 70/100 (quando o provedor disponibilizar esse dado; caso contrário, usar proxy documentado).
+- Pelo menos 3 dos critérios: chutes no alvo >=3; escanteios >=4; ataques perigosos >=25; finalizações >=8; pressão >=70.
+
+Antes de ligar a automação, escolher o provedor. Cobertura, estatísticas ao vivo, limites gratuitos e permissões comerciais variam por plano e competição. Não é correto prometer cobertura mundial gratuita sem validar o catálogo e os limites.
+
+Não há login em casa de apostas, acesso a contas ou previsão garantida. O app apenas analisa dados esportivos.
